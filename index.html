@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Shinchan: Shiro and the Coal Town - Official Fan Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background-color: #fef2e4;
+            color: #2c2b28;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .main-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            background: #fffaf2;
+            border-radius: 2rem;
+            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            padding: 2rem 2rem 2rem 2rem;
+        }
+
+        .hero-banner {
+            width: 100%;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            margin-bottom: 1.8rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .centered-headline {
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 600;
+            background: #ffeedb;
+            padding: 0.8rem;
+            border-radius: 60px;
+            margin-bottom: 1.5rem;
+            color: #c2491f;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            text-align: center;
+            font-weight: 800;
+            background: linear-gradient(135deg, #d94a1a, #b33a10);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin: 0.5rem 0 0.25rem;
+        }
+
+        .availability {
+            text-align: center;
+            font-weight: 500;
+            background: #fff0df;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 1.5rem auto;
+            padding: 0.5rem 1.8rem;
+            border-radius: 40px;
+            font-size: 1rem;
+            color: #b64926;
+        }
+
+        .game-poster {
+            display: flex;
+            justify-content: center;
+            margin: 1.2rem 0 1.8rem;
+        }
+
+        .game-poster img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 1.2rem;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+            max-height: 280px;
+            width: auto;
+        }
+
+        .video-section {
+            margin: 2rem 0;
+            background: #00000008;
+            border-radius: 1.5rem;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .video-section video {
+            max-width: 100%;
+            border-radius: 1.2rem;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            font-size: 2rem;
+            border-left: 8px solid #e25822;
+            padding-left: 1rem;
+            margin: 2rem 0 1.2rem;
+            color: #3b2a1f;
+        }
+
+        .characters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0 1rem;
+        }
+
+        .character-card {
+            background: #ffffff;
+            border-radius: 1.8rem;
+            padding: 1.2rem;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #ffe0bc;
+        }
+
+        .character-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 30px rgba(0, 0, 0, 0.1);
+            border-color: #e25822;
+        }
+
+        .character-avatar {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 0.8rem;
+            border-radius: 50%;
+            overflow: hidden;
+            background: #faeedf;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid #ffcf99;
+        }
+
+        .character-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .character-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0.5rem 0 0.3rem;
+            color: #c4451b;
+        }
+
+        .character-desc {
+            font-size: 0.9rem;
+            color: #5c4a34;
+            line-height: 1.4;
+        }
+
+        .extra-char-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 2rem;
+            margin: 1.5rem 0 2rem;
+        }
+
+        .gif-section {
+            display: flex;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+
+        .gif-section img {
+            max-width: 100%;
+            border-radius: 1.2rem;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 0.8rem;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            width: 210px;
+            color: #4f381f;
+        }
+
+        input, textarea {
+            flex: 1;
+            min-width: 220px;
+            padding: 0.75rem 1rem;
+            border-radius: 60px;
+            border: 1px solid #f1d5ae;
+            background: #fffef9;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: 0.2s;
+        }
+
+        textarea {
+            border-radius: 24px;
+            resize: vertical;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #e25822;
+            box-shadow: 0 0 0 3px rgba(226, 88, 34, 0.15);
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .radio-group label {
+            width: auto;
+            font-weight: normal;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        button {
+            background: #e25822;
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-top: 0.5rem;
+            width: 100%;
+            max-width: 260px;
+        }
+
+        button:hover {
+            background: #b5421a;
+            transform: scale(1.02);
+        }
+
+        footer {
+            margin-top: 3rem;
+            border-top: 2px dashed #ffd9ae;
+            padding-top: 1.8rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #9b7a5c;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #ffe0bb, transparent);
+            margin: 1rem 0;
+        }
+
+        @media (max-width: 700px) {
+            .main-container {
+                padding: 1rem;
+            }
+            .form-group label {
+                width: 100%;
+            }
+        }
+
+        .inline-tip {
+            background: #ffefdd;
+            border-radius: 28px;
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="main-container">
+    <div class="centered-headline">
+        🎮 Shinchan: Shiro and the Coal Town | Meet the Characters — Who's your favorite? 🍥
+    </div>
+
+    <header>
+        <div class="hero-banner">
+            <img src="assets/shin-chan-banner.jpg" alt="Shinchan Banner" onerror="this.src='https://placehold.co/1200x300?text=Shinchan+Banner'">
+        </div>
+        <h1>Shinchan: Shiro and the Coal Town</h1>
+        <div style="text-align: center;">
+            <span class="availability">🎮 Available on: Nintendo Switch and Windows PC</span>
+        </div>
+        <div class="game-poster">
+            <img src="assets/shinchan-coal-town-poster.jpg" alt="Shinchan Coal Town Poster" onerror="this.src='https://placehold.co/600x300?text=Game+Poster'">
+        </div>
+    </header>
+
+    <section class="video-section">
+        <video controls width="100%" poster="assets/shinchan-coal-town-poster.jpg">
+            <source src="assets/shinchan-and-the-coal-town.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem;">🎬 Official trailer: Shinchan and the Coal Town</p>
+    </section>
+
+    <section>
+        <h2>🌈 The Characters</h2>
+        <div class="characters-grid">
+            <div class="character-card">
+                <div class="character-avatar">
+                    <img src="assets/character-shinchan.png" alt="Shinchan">
+                </div>
+                <div class="character-name">Shinnosuke Nohara <span style="font-size:0.9rem;">(Shinchan)</span></div>
+                <div class="character-desc">The mischievous 5-year-old protagonist known for his hilarious antics and love of choco chips.</div>
+            </div>
+            <div class="character-card">
+                <div class="character-avatar">
+                    <img src="assets/character-misae.webp" alt="Misae Nohara">
+                </div>
+                <div class="character-name">Misae Nohara <span style="font-size:0.9rem;">(Mom)</span></div>
+                <div class="character-desc">Shinchan's short-tempered but loving mother, always trying to keep him in line.</div>
+            </div>
+            <div class="character-card">
+                <div class="character-avatar">
+                    <img src="assets/character-hiroshi.webp" alt="Hiroshi Nohara">
+                </div>
+                <div class="character-name">Hiroshi Nohara <span style="font-size:0.9rem;">(Dad)</span></div>
+                <div class="character-desc">The laid-back father who works at a company and enjoys his evening beer.</div>
+            </div>
+        </div>
+
+        <div class="extra-char-grid">
+            <div class="character-card">
+                <div class="character-avatar">
+                    <img src="assets/character-himawari.png" alt="Himawari">
+                </div>
+                <div class="character-name">Himawari <span style="font-size:0.9rem;">(Sister)</span></div>
+                <div class="character-desc">The youngest of the Noharas. Loves shiny objects and brandname goods. Smiles sideways, like Shinchan.</div>
+            </div>
+            <div class="character-card">
+                <div class="character-avatar">
+                    <img src="assets/character-shiro.png" alt="Shiro">
+                </div>
+                <div class="character-name">Yukino Nohara <span style="font-size:0.9rem;">(Shiro)</span></div>
+                <div class="character-desc">The family dog — small, fluffy, and sometimes the most sensible member of the household.</div>
+            </div>
+            <div class="character-card">
+                <div class="character-avatar">
+                    <img src="assets/character-toru-kazama.webp" alt="Toru Kazama">
+                </div>
+                <div class="character-name">Toru Kazama</div>
+                <div class="character-desc">The smart and responsible friend of Shinchan, often the voice of reason in the group.</div>
+            </div>
+            <div class="character-card">
+                <div class="character-avatar">
+                    <img src="assets/character-masao-sato.webp" alt="Masao Sato">
+                </div>
+                <div class="character-name">Masao Sato</div>
+                <div class="character-desc">Shy and gentle friend who often gets emotional but always loyal to the Kasukabe Defense Force.</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gif-section">
+        <img src="assets/shinchan.gif" alt="Shinchan funny animation" style="max-width:100%; border-radius: 1.2rem;">
+    </div>
+
+    <section>
+        <h2>⭐ Who's your favorite?</h2>
+        
+        <form id="fanSurveyForm" action="#" method="post">
+            <div class="form-group">
+                <label>🌟 Who's your favorite character?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="fav_character" value="Shinchan"> Shinchan</label>
+                    <label><input type="radio" name="fav_character" value="Misae"> Misae (Mom)</label>
+                    <label><input type="radio" name="fav_character" value="Hiroshi"> Hiroshi (Dad)</label>
+                    <label><input type="radio" name="fav_character" value="Himawari"> Himawari</label>
+                    <label><input type="radio" name="fav_character" value="Shiro"> Shiro</label>
+                    <label><input type="radio" name="fav_character" value="Kazama"> Toru Kazama</label>
+                    <label><input type="radio" name="fav_character" value="Masao"> Masao Sato</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>📝 Character not in the list? Write their name below:</label>
+                <input type="text" id="other_character" name="other_character" placeholder="e.g., Ai Suotome,园长先生">
+            </div>
+
+            <div class="form-group">
+                <label>💬 Why do you like this character?</label>
+                <textarea rows="2" name="like_reason" placeholder="State your reasons in a couple of lines..."></textarea>
+            </div>
+
+            <hr>
+
+            <h3>📋 Tell us a bit more about yourself</h3>
+
+            <div class="form-group">
+                <label>🧑 Your Name:</label>
+                <input type="text" name="username" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label>⚥ Your Gender:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>📅 Your Date of Birth:</label>
+                <input type="text" name="dob" placeholder="dd.mm.yyyy" pattern="\d{2}\.\d{2}\.\d{4}" title="Format: dd.mm.yyyy">
+                <span style="font-size:0.75rem; color:#8b694a;">(dd.mm.yyyy)</span>
+            </div>
+
+            <div class="form-group">
+                <label>📧 Your Email:</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div style="display: flex; justify-content: center;">
+                <button type="submit">✨ Submit ✨</button>
+            </div>
+            <div id="formFeedbackMsg" style="text-align:center; margin-top:1rem; display:none;"></div>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Programming4 • Shinchan Lovers Community</p>
+        <p>📧 Get in touch with us: <a href="mailto:shinnchan-lovers@justlearninghtml.com" style="color:#e25822; text-decoration:none;">shinnchan-lovers@justlearninghtml.com</a></p>
+        <p style="font-size:0.7rem;">All assets used for educational purpose | Shinchan: Shiro and the Coal Town fan page</p>
+    </footer>
+</div>
+
+<script>
+    (function() {
+        const form = document.getElementById('fanSurveyForm');
+        const feedbackDiv = document.getElementById('formFeedbackMsg');
+
+        function showMessage(msg, isError = false) {
+            feedbackDiv.style.display = 'block';
+            feedbackDiv.textContent = msg;
+            feedbackDiv.style.backgroundColor = isError ? '#ffe0db' : '#d9f0da';
+            feedbackDiv.style.color = isError ? '#a12a0a' : '#2a6b2f';
+            feedbackDiv.style.borderRadius = '32px';
+            feedbackDiv.style.padding = '0.8rem';
+            setTimeout(() => {}, 5000);
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str.replace(/[&<>]/g, function(m) {
+                if (m === '&') return '&amp;';
+                if (m === '<') return '&lt;';
+                if (m === '>') return '&gt;';
+                return m;
+            });
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            let selectedFav = '';
+            const favRadios = document.querySelectorAll('input[name="fav_character"]');
+            for (let radio of favRadios) {
+                if (radio.checked) { selectedFav = radio.value; break; }
+            }
+
+            const otherCharacter = document.getElementById('other_character').value.trim();
+            const likeReason = document.querySelector('textarea[name="like_reason"]').value.trim();
+            const userName = document.querySelector('input[name="username"]').value.trim();
+            let selectedGender = '';
+            const genderRadios = document.querySelectorAll('input[name="gender"]');
+            for (let radio of genderRadios) {
+                if (radio.checked) { selectedGender = radio.value; break; }
+            }
+            const dob = document.querySelector('input[name="dob"]').value.trim();
+            const email = document.querySelector('input[name="email"]').value.trim();
+
+            let errors = [];
+            if (!userName) errors.push("Please enter your name");
+            if (!email) errors.push("Email address required");
+            else if (!email.includes('@') || !email.includes('.')) errors.push("Valid email required (e.g., name@domain.com)");
+            if (!selectedFav && !otherCharacter) errors.push("Select a favorite character or name another one");
+
+            if (dob) {
+                const dobPattern = /^\d{2}\.\d{2}\.\d{4}$/;
+                if (!dobPattern.test(dob)) errors.push("Date format must be dd.mm.yyyy");
+                else {
+                    const parts = dob.split('.');
+                    const day = parseInt(parts[0], 10);
+                    const month = parseInt(parts[1], 10);
+                    const year = parseInt(parts[2], 10);
+                    if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > new Date().getFullYear())
+                        errors.push("Invalid date range");
+                }
+            }
+
+            if (errors.length > 0) {
+                showMessage("❌ Validation failed:\n" + errors.join("; "), true);
+                return;
+            }
+
+            const favoriteDisplay = selectedFav ? selectedFav : (otherCharacter ? `Other: ${otherCharacter}` : "Not specified");
+            const reasonText = likeReason ? likeReason : "No reason provided";
+            const genderDisplay = selectedGender ? selectedGender : "Not specified";
+
+            let existingSummary = document.getElementById('submissionSummary');
+            if (existingSummary) existingSummary.remove();
+
+            const summaryDiv = document.createElement('div');
+            summaryDiv.id = 'submissionSummary';
+            summaryDiv.style.backgroundColor = '#fff2e6';
+            summaryDiv.style.borderRadius = '28px';
+            summaryDiv.style.padding = '1.2rem';
+            summaryDiv.style.marginTop = '1.5rem';
+            summaryDiv.style.border = '1px solid #ffcd94';
+            summaryDiv.innerHTML = `
+                <h4 style="color:#c4451b; margin-bottom:0.6rem;">✅ Thank you, ${escapeHtml(userName)}!</h4>
+                <p><strong>✨ Favorite character:</strong> ${escapeHtml(favoriteDisplay)}</p>
+                ${otherCharacter ? `<p><strong>📖 Additional character:</strong> ${escapeHtml(otherCharacter)}</p>` : ''}
+                <p><strong>💬 Why you like them:</strong> ${escapeHtml(reasonText)}</p>
+                <p><strong>👤 About you:</strong> ${escapeHtml(userName)} | ${escapeHtml(genderDisplay)} | DOB: ${escapeHtml(dob || 'not provided')} | Email: ${escapeHtml(email)}</p>
+                <p style="font-size:0.85rem;">🎉 Your response has been recorded. Thanks for being a Shinchan fan!</p>
+            `;
+            const surveySection = document.querySelector('#fanSurveyForm').closest('section');
+            surveySection.appendChild(summaryDiv);
+            showMessage("Form submitted successfully! Summary added below.", false);
+            summaryDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        if (form) {
+            form.addEventListener('submit', handleFormSubmit);
+        }
+    })();
+</script>
+</body>
+</html>
